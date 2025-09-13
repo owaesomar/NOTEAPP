@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-zinc-800 min-h-screen">
+    <div
+      class="flex form text-white p-5 gap-10 flex-col max-w-2xl mx-auto mt-10"
+    >
+      <a href="/" class="bg-blue-600 max-w-20 text-white-600 pl-2 rounded-md"
+        >Go back</a
+      >
+      <form action="/editPost" method="POST">
+        <input
+          class="w-full rounded-lg block bg-zinc-400 px-5 py-5 mb-2"
+          type="text"
+          placeholder="Title"
+          name="title"
+          value="<%= title %>"
+        />
+        <input
+          class="w-full rounded-lg block bg-zinc-400 px-5 py-5"
+          type="text"
+          placeholder="Title"
+          name="newTitle"
+          value="<%= title.replace(/\.txt$/, '') %>"
+        />
+        <input
+          class="w-full rounded-lg block bg-zinc-400 px-5 py-5 mt-2 h-50"
+          type="text"
+          placeholder="Write your new Note here"
+          name="newNote"
+        />
+
+        <input
+          class="bg-yellow-600 rounded-lg mt-2 w-30"
+          type="submit"
+          value="Rename Note"
+        />
+        
+      </form>
+    </div>
+  </body>
+</html>
